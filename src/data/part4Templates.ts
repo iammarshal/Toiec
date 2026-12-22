@@ -1,0 +1,58 @@
+import { Part4Template } from '../types';
+
+export const PART4_TEMPLATES: Part4Template[] = [
+  {
+    id: 1,
+    nameVi: '1. Tin nhắn thoại',
+    nameEn: 'Phone message',
+    zone1: 'Người gọi là ai / từ công ty nào / mục đích gọi.',
+    zone2: 'Sự cố phát sinh, đổi lịch, hoặc báo giá/đơn hàng.',
+    zone3: 'Yêu cầu gọi lại, gửi giấy tờ hoặc xác nhận.',
+    signalExamples: ['Hi, this is... calling from...', 'Unfortunately / Actually...', 'Please call me back at...'],
+  },
+  {
+    id: 2,
+    nameVi: '2. Thông báo',
+    nameEn: 'Announcement',
+    zone1: 'Chào khách/nhân viên + sự kiện hoặc thay đổi chính.',
+    zone2: 'Lý do thay đổi, thời gian áp dụng, quy định mới.',
+    zone3: 'Hướng dẫn bước tiếp theo (Please move / Visit / Sign up).',
+    signalExamples: ['Attention all staff / shoppers...', 'Due to / Effective Monday...', 'Please be sure to...'],
+  },
+  {
+    id: 3,
+    nameVi: '3. Quảng cáo / Đài',
+    nameEn: 'Advertisement',
+    zone1: 'Tên sản phẩm, cửa hàng hoặc dịch vụ mới mở.',
+    zone2: 'Điểm nổi bật, ưu đãi giảm giá, điều kiện khuyến mãi.',
+    zone3: 'Địa chỉ, số điện thoại, website hoặc hạn chót ưu đãi.',
+    signalExamples: ['Are you tired of...?', 'For a limited time, save 20%...', 'Visit our website before Friday...'],
+  },
+  {
+    id: 4,
+    nameVi: '4. Giới thiệu diễn giả',
+    nameEn: 'Introduction',
+    zone1: 'Tên sự kiện + tên người được giới thiệu/vinh danh.',
+    zone2: 'Thành tích nổi bật, quá trình công tác của người đó.',
+    zone3: 'Chủ đề bài phát biểu sắp tới hoặc hoạt động tiếp theo.',
+    signalExamples: ['Welcome to tonight\'s awards banquet...', 'Over the past decade, she has...', 'Please join me in welcoming...'],
+  },
+  {
+    id: 5,
+    nameVi: '5. Tham quan / Đào tạo',
+    nameEn: 'Tour / Talk',
+    zone1: 'Địa điểm đang đứng hoặc chủ đề buổi họp/đào tạo.',
+    zone2: 'Lịch sử, tính năng, lưu ý an toàn hoặc quy trình mới.',
+    zone3: 'Lịch trình chặng kế tiếp, phát tài liệu hoặc hỏi đáp.',
+    signalExamples: ['Welcome to the botanical garden / orientation...', 'Before we proceed, note that...', 'Next, we\'ll head over to / take a look at this handout...'],
+  },
+  {
+    id: 6,
+    nameVi: '6. Bản tin',
+    nameEn: 'Traffic / Weather',
+    zone1: 'Tình hình chung và khu vực bị ảnh hưởng.',
+    zone2: 'Nguyên nhân (sửa đường, bão, tai nạn) và thời gian.',
+    zone3: 'Tuyến đường thay thế, lời khuyên hoặc mục sau quảng cáo.',
+    signalExamples: ['Good morning commuters, here\'s your traffic update...', 'Because of heavy rain / road repair...', 'We recommend taking Route 9 / stay tuned after these messages...'],
+  },
+];
